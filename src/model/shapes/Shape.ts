@@ -118,6 +118,9 @@ export abstract class Shape implements ReadonlyShape {
   protected abstract setGeometryAttribute(name: string, value: string): void;
   public abstract move(dx: number, dy: number): void;
   public abstract scale(factor: number): void;
+  public ownSvgContent(): string {
+    return this.toSvg(0);
+  }
   public abstract toSvg(indent: number): string;
   public abstract summary(): string;
   public abstract detailLines(): string[];

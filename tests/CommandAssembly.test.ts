@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join, resolve, relative, dirname } from "node:path";
+import { join, resolve, relative, dirname, isAbsolute } from "node:path";
 import { test } from "node:test";
 
 const root = resolve(__dirname, "../..");
@@ -14,6 +14,11 @@ function run(cwd: string, input: string, config?: string, entry = harness): stri
   assert.equal(result.status, 0, result.stderr);
   assert.equal(result.stderr, "");
   return result.stdout;
+}
+
+function modulePath(config: string, plugin: string): string {
+  const path = relative(dirname(config), plugin);
+  return isAbsolute(path) ? path : "./" + path;
 }
 
 function fixture(): string {
@@ -28,7 +33,7 @@ test("code and configuration contract harness produce identical transcript bytes
   const cwd = fixture();
   try {
     const input = readFileSync(join(root, "doc/transcript/b-commands.txt"), "utf8");
-    const expected = readFileSync(join(root, "doc/transcript/b-commands.expected.txt"), "utf8");
+    const expected = readFileSync(join(root, "doc/transcript/b-commands.expected.txt"), "utf8").replace(/\r\n/g, "\n");
     const code = run(cwd, input);
     const configured = run(cwd, input, join(root, "examples/command-plugins.config.json"));
     assert.equal(code, expected);
@@ -46,7 +51,7 @@ test("configuration can enable either command independently with paths relative 
   try {
     for (const selected of ["stats", "dir", "none"]) {
       const plugins = ["stats", "dir"].map((name) => ({
-        module: `./${relative(dirname(file), join(root, `src/plugins/command-${name}`))}`,
+        module: modulePath(file, join(root, `src/plugins/command-${name}`)),
         enabled: name === selected,
       }));
       // A nonexistent disabled entry must never be evaluated.

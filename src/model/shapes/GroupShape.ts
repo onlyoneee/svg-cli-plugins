@@ -54,6 +54,9 @@ export class GroupShape extends Shape {
     throw new EditorError(`unknown attribute: ${name}`);
   }
 
+  public override ownSvgContent(): string {
+    return this.commonSvgAttributes();
+  }
   public override toSvg(indent: number): string {
     const pad = "  ".repeat(indent);
     if (this.childList.length === 0) return `${pad}<g ${this.commonSvgAttributes()}/>`;
