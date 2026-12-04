@@ -70,6 +70,7 @@ export class ReadCliCommand extends BuiltinCliCommand {
     this.exactArgs(arguments_, 1, "read <file.svg>");
     const path = arguments_[0] ?? "";
     const result = this.reader.read(path);
+    result.document.markSavepoint();
     this.session.replaceDocument(result.document);
     this.session.markIoBoundary();
     return [...result.warnings, `read ${path} (${result.document.countElements()} elements)`].join("\n");
@@ -89,6 +90,7 @@ export class SaveCliCommand extends BuiltinCliCommand {
     if (arguments_.length > 1) throw new EditorError("usage: save [file.svg]");
     const document = this.session.requireDocument();
     const path = this.writer.write(document, arguments_[0]);
+    document.markSavepoint();
     this.session.markIoBoundary();
     return `saved to ${path} (${document.countElements()} elements)`;
   }
