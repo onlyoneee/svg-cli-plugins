@@ -1,3 +1,4 @@
+import { DocumentSavepoint } from "./DocumentSavepoint.js";
 import { EditorError } from "../errors/EditorError.js";
 import type { ReadonlyDocument } from "../api/ReadonlyDocument.js";
 import type { ShapePlacement } from "./ShapePlacement.js";
@@ -8,13 +9,27 @@ export class SvgDocument implements ReadonlyDocument {
   private rootShapes: Shape[] = [];
   private sourcePathValue: string | null = null;
 
+  private savepoint: DocumentSavepoint;
+
   public constructor(
     private widthValue = 800,
     private heightValue = 600,
   ) {
     this.validateCanvas(widthValue, heightValue);
+    this.savepoint = this.captureSavepoint();
   }
 
+  public markSavepoint(): void {
+    this.savepoint = this.captureSavepoint();
+  }
+
+  public changesSinceSavepoint() {
+    return this.captureSavepoint().changesFrom(this.savepoint);
+  }
+
+  private captureSavepoint(): DocumentSavepoint {
+    return DocumentSavepoint.capture(this.width, this.height, this.roots);
+  }
   public get width(): number {
     return this.widthValue;
   }

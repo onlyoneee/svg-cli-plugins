@@ -11,7 +11,7 @@ export type { CommandRegistration } from "./CommandRegistration.js";
 export type { Plugin } from "./Plugin.js";
 export type { PluginContext } from "./PluginContext.js";
 export type { PluginContributions, PluginManifest } from "./PluginManifest.js";
-export type { ReadonlyDocument } from "./ReadonlyDocument.js";
+export type { DocumentChanges, ReadonlyDocument } from "./ReadonlyDocument.js";
 export type { ReadonlyShape } from "./ReadonlyShape.js";
 export type {
   ShapeCreateRequest,

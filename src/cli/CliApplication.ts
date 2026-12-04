@@ -27,6 +27,7 @@ export class CliApplication {
   private readonly attributeHandlerRegistry = new AttributeHandlerRegistry();
   private readonly treeDecoratorRegistry = new TreeDecoratorRegistry();
   private readonly activationErrors: string[] = [];
+  private readonly pluginManager: PluginActivationManager;
   private readonly dispatcher: CommandDispatcher;
 
   public constructor(plugins: readonly CliPluginInput[] = []) {
@@ -37,7 +38,7 @@ export class CliApplication {
       this.treeDecoratorRegistry,
     );
 
-    const pluginManager = new PluginActivationManager(pluginContext);
+    const pluginManager = this.pluginManager = new PluginActivationManager(pluginContext);
 
     pluginManager.activateSync(new BuiltinShapeProvidersPlugin());
     const shapeFactory = new ShapeFactory(this.shapeProviderRegistry);
@@ -54,6 +55,12 @@ export class CliApplication {
     const activationResult = pluginManager.activateAllSync(plugins.map((plugin) => this.activationRequest(plugin)));
     this.activationErrors.push(...activationResult.errors);
     this.dispatcher = new CommandDispatcher(this.commandRegistry, this.commandContext);
+  }
+
+  public async activatePlugin(request: PluginActivationRequest): Promise<string | undefined> {
+    const result = await this.pluginManager.activateAll([request]);
+    this.activationErrors.push(...result.errors);
+    return result.errors[0];
   }
 
   public startupErrors(): readonly string[] {
