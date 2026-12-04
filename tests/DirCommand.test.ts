@@ -61,10 +61,21 @@ test("dir and the real adapter handle direct entries, symlinks, empty and unread
     writeFileSync(join(root, "docs", "nested.txt"), "not listed");
     writeFileSync(join(root, ".hidden"), "");
     writeFileSync(join(root, "demo.svg"), "");
-    symlinkSync("docs", join(root, "dir-link"), "dir");
-    symlinkSync("demo.svg", join(root, "file-link"), "file");
-    symlinkSync("missing", join(root, "broken-link"), "file");
-    const expected = "[DIR]  docs\n[FILE]  .hidden\n[FILE]  demo.svg\n[OTHER]  broken-link\n[OTHER]  dir-link\n[OTHER]  file-link";
+    const windows = process.platform === "win32";
+    const other: string[] = [];
+    try {
+      symlinkSync(windows ? join(root, "docs") : "docs", join(root, "dir-link"), windows ? "junction" : "dir");
+      other.push("dir-link");
+      symlinkSync("demo.svg", join(root, "file-link"), "file");
+      other.push("file-link");
+      symlinkSync("missing", join(root, "broken-link"), "file");
+      other.push("broken-link");
+    } catch (error) {
+      // Restricted Windows hosts can deny creation of links.
+      if (!windows || (error as NodeJS.ErrnoException).code !== "EPERM") throw error;
+    }
+    const expected = ["[DIR]  docs", "[FILE]  .hidden", "[FILE]  demo.svg",
+      ...other.sort().map((name) => "[OTHER]  " + name)].join("\n");
     assert.equal(command.execute([], queryContext(null, root)), expected);
     assert.equal(command.execute([], queryContext(null, root)), expected);
     for (const path of [join(root, "missing"), join(root, "demo.svg")]) {

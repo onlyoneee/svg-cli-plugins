@@ -1,10 +1,8 @@
-import type { Plugin, PluginContext, ReadonlyDocument, TreeDecorationContext, TreeDecorator, TreeNodeView } from "../../api/index.js";
-
-type Changes = ReturnType<NonNullable<ReadonlyDocument["changesSinceSavepoint"]>>;
+import type { DocumentChanges, Plugin, PluginContext, TreeDecorationContext, TreeDecorator, TreeNodeView } from "../../api/index.js";
 
 class ModifiedStarDecorator implements TreeDecorator {
   public readonly name = "modified-star";
-  private readonly changesByRender = new WeakMap<TreeDecorationContext, Changes | undefined>();
+  private readonly changesByRender = new WeakMap<TreeDecorationContext, DocumentChanges | undefined>();
 
   public decorate(node: TreeNodeView, context: TreeDecorationContext): string | undefined {
     if (!this.changesByRender.has(context)) {
