@@ -641,13 +641,13 @@ svg (800x600)
 
 ### 7.6 第 7 节 · 指标
 
-`npm run metrics` 对比 tag `final` 与生成时的 HEAD。当前摘要（commit 之后须再跑一次）：
+`npm run metrics` 对比 tag `final` 与生成时的 HEAD。当前摘要见 [`docs/metrics/summary.md`](../docs/metrics/summary.md)：
 
 | 类别 | 行数 Δ | 复杂度 Δ |
 |---|---|---|
 | kernel | +1530 | +157 |
-| assembly | +171 | +68 |
-| plugin | +318 | +52 |
+| assembly | +174 | +68 |
+| plugin | +328 | +52 |
 
 全文 [`docs/metrics/summary.md`](../docs/metrics/summary.md)，逐文件 [`docs/metrics/files.md`](../docs/metrics/files.md)。数字由 `scripts/generate-metrics.mjs` 从 git 历史生成。
 

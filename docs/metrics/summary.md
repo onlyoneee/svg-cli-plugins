@@ -2,7 +2,7 @@
 
 - 脚本：`scripts/generate-metrics.mjs`
 - 基线：`final` (`c355b2bc09bfdcc225dd9e4bf49e5dc32fcdf043`)
-- 对比：`HEAD` (`61ab22e01b432c35f8a876e7070ef796f7f3aad9`)
+- 对比：`HEAD` (`1f1eee081eb8438f6f39ebd79ff2f26562aa932e`)
 - 排除：`node_modules/`、`dist/`、`docs/metrics/`、`.DS_Store`
 - 重新生成：`npm run metrics`
 
@@ -20,7 +20,7 @@
 | 类别 | 行数 final | 行数 HEAD | 行数 Δ |
 | --- | --- | --- | --- |
 | test | 350 | 2247 | 1897 |
-| doc | 232 | 2598 | 2366 |
+| doc | 232 | 4186 | 3954 |
 | other | 922 | 2581 | 1659 |
 
 圈复杂度是源码决策点的近似值，不是工具链厂商报告。本仓库没有 VSCode 扩展，因此没有单独的扩展增量。

@@ -4,13 +4,11 @@
 
 | 路径 | 类别 | 变化 | 行数 final | 行数 HEAD | 行数 Δ | 复杂度 Δ | 职责 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `"doc/B\346\210\220\345\221\230\346\226\207\346\241\243.md"` | other | added | 0 | 0 | 0 | 0 | 工程元数据 |
-| `"doc/C\346\210\220\345\221\230\346\226\207\346\241\243.md"` | other | added | 0 | 0 | 0 | 0 | 工程元数据 |
-| `"doc/D\346\210\220\345\221\230\346\226\207\346\241\243.md"` | other | added | 0 | 0 | 0 | 0 | 工程元数据 |
-| `"doc/\350\257\276\347\250\213\351\252\214\346\224\266-\347\254\254\344\272\214\351\203\250\345\210\206.md"` | other | added | 0 | 0 | 0 | 0 | 工程元数据 |
-| `"doc/\351\252\214\346\224\266\346\270\205\345\215\225.md"` | other | added | 0 | 0 | 0 | 0 | 工程元数据 |
 | `.gitignore` | other | kept | 7 | 8 | 1 | 0 | 工程元数据 |
 | `README.md` | doc | kept | 232 | 245 | 13 | 0 | 设计与过程文档 |
+| `doc/B成员文档.md` | doc | added | 0 | 310 | 310 | 0 | 设计与过程文档 |
+| `doc/C成员文档.md` | doc | added | 0 | 312 | 312 | 0 | 设计与过程文档 |
+| `doc/D成员文档.md` | doc | added | 0 | 334 | 334 | 0 | 设计与过程文档 |
 | `doc/README.md` | doc | added | 0 | 672 | 672 | 0 | 设计与过程文档 |
 | `doc/adr-002-svg-read-fallback.md` | doc | added | 0 | 152 | 152 | 0 | 设计与过程文档 |
 | `doc/adr-003-plugin-activation-transaction.md` | doc | added | 0 | 193 | 193 | 0 | 设计与过程文档 |
@@ -51,6 +49,8 @@
 | `doc/transcript/flowchart-box.svg` | doc | added | 0 | 14 | 14 | 0 | 设计与过程文档 |
 | `doc/transcript/other.svg` | doc | added | 0 | 11 | 11 | 0 | 设计与过程文档 |
 | `doc/transcript/plugins.empty.json` | doc | added | 0 | 3 | 3 | 0 | 设计与过程文档 |
+| `doc/课程验收-第二部分.md` | doc | added | 0 | 508 | 508 | 0 | 设计与过程文档 |
+| `doc/验收清单.md` | doc | added | 0 | 124 | 124 | 0 | 设计与过程文档 |
 | `docs/README.md` | other | added | 0 | 10 | 10 | 0 | 工程元数据 |
 | `docs/images/architecture-after.png` | other | added | 0 | 735 | 735 | 0 | 工程元数据 |
 | `docs/images/architecture-after.svg` | other | added | 0 | 1 | 1 | 0 | 工程元数据 |

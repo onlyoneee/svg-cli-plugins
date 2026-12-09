@@ -19,7 +19,11 @@ const exclude = [
 const source = /\.(ts|mts|js|mjs)$/;
 
 function git(args, encoding = "utf8") {
-  return execFileSync("git", args, { cwd: root, encoding, maxBuffer: 32 * 1024 * 1024 });
+  return execFileSync("git", ["-c", "core.quotepath=false", ...args], {
+    cwd: root,
+    encoding,
+    maxBuffer: 32 * 1024 * 1024,
+  });
 }
 
 function trackedFiles(ref) {
