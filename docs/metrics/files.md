@@ -4,17 +4,79 @@
 
 | 路径 | 类别 | 变化 | 行数 final | 行数 HEAD | 行数 Δ | 复杂度 Δ | 职责 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `.gitignore` | other | kept | 7 | 7 | 0 | 0 | 工程元数据 |
-| `README.md` | doc | kept | 232 | 232 | 0 | 0 | 设计与过程文档 |
-| `doc/README.md` | doc | added | 0 | 7 | 7 | 0 | 设计与过程文档 |
+| `"doc/B\346\210\220\345\221\230\346\226\207\346\241\243.md"` | other | added | 0 | 0 | 0 | 0 | 工程元数据 |
+| `"doc/C\346\210\220\345\221\230\346\226\207\346\241\243.md"` | other | added | 0 | 0 | 0 | 0 | 工程元数据 |
+| `"doc/D\346\210\220\345\221\230\346\226\207\346\241\243.md"` | other | added | 0 | 0 | 0 | 0 | 工程元数据 |
+| `"doc/\350\257\276\347\250\213\351\252\214\346\224\266-\347\254\254\344\272\214\351\203\250\345\210\206.md"` | other | added | 0 | 0 | 0 | 0 | 工程元数据 |
+| `"doc/\351\252\214\346\224\266\346\270\205\345\215\225.md"` | other | added | 0 | 0 | 0 | 0 | 工程元数据 |
+| `.gitignore` | other | kept | 7 | 8 | 1 | 0 | 工程元数据 |
+| `README.md` | doc | kept | 232 | 245 | 13 | 0 | 设计与过程文档 |
+| `doc/README.md` | doc | added | 0 | 672 | 672 | 0 | 设计与过程文档 |
+| `doc/adr-002-svg-read-fallback.md` | doc | added | 0 | 152 | 152 | 0 | 设计与过程文档 |
+| `doc/adr-003-plugin-activation-transaction.md` | doc | added | 0 | 193 | 193 | 0 | 设计与过程文档 |
+| `doc/adr-004-box-invariants.md` | doc | added | 0 | 33 | 33 | 0 | 设计与过程文档 |
+| `doc/architecture-after.puml` | doc | added | 0 | 126 | 126 | 0 | 设计与过程文档 |
+| `doc/architecture-before.puml` | doc | added | 0 | 102 | 102 | 0 | 设计与过程文档 |
+| `doc/architecture-diagrams.md` | doc | added | 0 | 104 | 104 | 0 | 设计与过程文档 |
 | `doc/b-command-plugins.md` | doc | added | 0 | 181 | 181 | 0 | 设计与过程文档 |
 | `doc/d-tree-labels-and-assembly.md` | doc | added | 0 | 31 | 31 | 0 | 设计与过程文档 |
+| `doc/extension-points-and-attribute-adr.md` | doc | added | 0 | 403 | 403 | 0 | 设计与过程文档 |
 | `doc/transcript/b-commands.expected.txt` | doc | added | 0 | 18 | 18 | 0 | 设计与过程文档 |
 | `doc/transcript/b-commands.txt` | doc | added | 0 | 15 | 15 | 0 | 设计与过程文档 |
+| `doc/transcript/cli-1-box.expected.txt` | doc | added | 0 | 20 | 20 | 0 | 设计与过程文档 |
+| `doc/transcript/cli-1-box.txt` | doc | added | 0 | 13 | 13 | 0 | 设计与过程文档 |
+| `doc/transcript/cli-1.expected.txt` | doc | added | 0 | 32 | 32 | 0 | 设计与过程文档 |
+| `doc/transcript/cli-1.plugins.expected.txt` | doc | added | 0 | 32 | 32 | 0 | 设计与过程文档 |
+| `doc/transcript/cli-1.txt` | doc | added | 0 | 20 | 20 | 0 | 设计与过程文档 |
+| `doc/transcript/course-dir-empty.expected.txt` | doc | added | 0 | 2 | 2 | 0 | 设计与过程文档 |
+| `doc/transcript/course-dir-empty.txt` | doc | added | 0 | 3 | 3 | 0 | 设计与过程文档 |
+| `doc/transcript/course-dir-fail.txt` | doc | added | 0 | 3 | 3 | 0 | 设计与过程文档 |
+| `doc/transcript/course-dir.expected.txt` | doc | added | 0 | 4 | 4 | 0 | 设计与过程文档 |
+| `doc/transcript/course-dir.txt` | doc | added | 0 | 2 | 2 | 0 | 设计与过程文档 |
+| `doc/transcript/course-n1-1-create.txt` | doc | added | 0 | 3 | 3 | 0 | 设计与过程文档 |
+| `doc/transcript/course-n1-2-fill.txt` | doc | added | 0 | 4 | 4 | 0 | 设计与过程文档 |
+| `doc/transcript/course-n1-3-label.txt` | doc | added | 0 | 5 | 5 | 0 | 设计与过程文档 |
+| `doc/transcript/course-n1-4-undo-label.txt` | doc | added | 0 | 6 | 6 | 0 | 设计与过程文档 |
+| `doc/transcript/course-n1-5-redo-label.txt` | doc | added | 0 | 7 | 7 | 0 | 设计与过程文档 |
+| `doc/transcript/course-n1-6-undo-fill.txt` | doc | added | 0 | 5 | 5 | 0 | 设计与过程文档 |
+| `doc/transcript/course-n1.expected.txt` | doc | added | 0 | 29 | 29 | 0 | 设计与过程文档 |
+| `doc/transcript/course-n1.txt` | doc | added | 0 | 16 | 16 | 0 | 设计与过程文档 |
+| `doc/transcript/course-rect-label.expected.txt` | doc | added | 0 | 9 | 9 | 0 | 设计与过程文档 |
+| `doc/transcript/course-rect-label.txt` | doc | added | 0 | 8 | 8 | 0 | 设计与过程文档 |
+| `doc/transcript/course-stats.expected.txt` | doc | added | 0 | 22 | 22 | 0 | 设计与过程文档 |
+| `doc/transcript/course-stats.txt` | doc | added | 0 | 16 | 16 | 0 | 设计与过程文档 |
+| `doc/transcript/course-tree-labels.expected.txt` | doc | added | 0 | 12 | 12 | 0 | 设计与过程文档 |
+| `doc/transcript/course-tree-labels.txt` | doc | added | 0 | 8 | 8 | 0 | 设计与过程文档 |
+| `doc/transcript/demo.svg` | doc | added | 0 | 9 | 9 | 0 | 设计与过程文档 |
+| `doc/transcript/flowchart-box.svg` | doc | added | 0 | 14 | 14 | 0 | 设计与过程文档 |
+| `doc/transcript/other.svg` | doc | added | 0 | 11 | 11 | 0 | 设计与过程文档 |
+| `doc/transcript/plugins.empty.json` | doc | added | 0 | 3 | 3 | 0 | 设计与过程文档 |
+| `docs/README.md` | other | added | 0 | 10 | 10 | 0 | 工程元数据 |
+| `docs/images/architecture-after.png` | other | added | 0 | 735 | 735 | 0 | 工程元数据 |
+| `docs/images/architecture-after.svg` | other | added | 0 | 1 | 1 | 0 | 工程元数据 |
+| `docs/images/architecture-before.png` | other | added | 0 | 273 | 273 | 0 | 工程元数据 |
+| `docs/images/architecture-before.svg` | other | added | 0 | 1 | 1 | 0 | 工程元数据 |
+| `docs/images/attr-3.4/1-create.svg` | other | added | 0 | 7 | 7 | 0 | 工程元数据 |
+| `docs/images/attr-3.4/2-fill.svg` | other | added | 0 | 7 | 7 | 0 | 工程元数据 |
+| `docs/images/attr-3.4/3-label.svg` | other | added | 0 | 7 | 7 | 0 | 工程元数据 |
+| `docs/images/attr-3.4/4-undo-label.svg` | other | added | 0 | 7 | 7 | 0 | 工程元数据 |
+| `docs/images/attr-3.4/5-redo-label.svg` | other | added | 0 | 7 | 7 | 0 | 工程元数据 |
+| `docs/images/attr-3.4/6-undo-fill.svg` | other | added | 0 | 7 | 7 | 0 | 工程元数据 |
+| `docs/images/b-commands-dir.svg` | other | added | 0 | 16 | 16 | 0 | 工程元数据 |
+| `docs/images/b-commands-stats.svg` | other | added | 0 | 17 | 17 | 0 | 工程元数据 |
+| `docs/images/course-dir.svg` | other | added | 0 | 14 | 14 | 0 | 工程元数据 |
+| `docs/images/course-rect.svg` | other | added | 0 | 4 | 4 | 0 | 工程元数据 |
+| `docs/images/course-stats.svg` | other | added | 0 | 13 | 13 | 0 | 工程元数据 |
+| `docs/images/course-tree-labels.svg` | other | added | 0 | 10 | 10 | 0 | 工程元数据 |
+| `docs/images/demo.svg` | other | added | 0 | 9 | 9 | 0 | 工程元数据 |
+| `docs/images/flowchart-box.svg` | other | added | 0 | 14 | 14 | 0 | 工程元数据 |
 | `examples/command-plugins.config.json` | assembly | added | 0 | 10 | 10 | 0 | 装配处：插件实例化、配置加载与进程入口 |
 | `package-lock.json` | other | kept | 876 | 876 | 0 | 0 | 工程元数据 |
-| `package.json` | other | kept | 20 | 24 | 4 | 0 | 工程元数据 |
-| `plugins.config.json` | assembly | added | 0 | 8 | 8 | 0 | 装配处：插件实例化、配置加载与进程入口 |
+| `package.json` | other | kept | 20 | 25 | 5 | 0 | 工程元数据 |
+| `plugins.config.json` | assembly | added | 0 | 9 | 9 | 0 | 装配处：插件实例化、配置加载与进程入口 |
+| `scripts/capture-transcripts.mts` | other | added | 0 | 105 | 105 | 11 | 工程元数据 |
+| `scripts/generate-metrics.mjs` | other | added | 0 | 301 | 301 | 43 | 工程元数据 |
+| `scripts/run-transcripts.mjs` | other | added | 0 | 88 | 88 | 10 | 工程元数据 |
 | `src/api/AttributeHandler.ts` | kernel | added | 0 | 24 | 24 | 3 | 插件可依赖的公开接口 |
 | `src/api/AttributeHandlerContext.ts` | kernel | added | 0 | 6 | 6 | 0 | 插件可依赖的公开接口 |
 | `src/api/AttributeHandlerRegistration.ts` | kernel | added | 0 | 5 | 5 | 0 | 插件可依赖的公开接口 |
@@ -35,7 +97,7 @@
 | `src/api/TreeNodeView.ts` | kernel | added | 0 | 7 | 7 | 0 | 插件可依赖的公开接口 |
 | `src/api/UndoableOperation.ts` | kernel | added | 0 | 7 | 7 | 0 | 插件可依赖的公开接口 |
 | `src/api/index.ts` | kernel | added | 0 | 36 | 36 | 0 | 插件可依赖的公开接口 |
-| `src/assembly/command-plugins-main.mts` | assembly | added | 0 | 15 | 15 | 0 | 代码装配与配置加载器 |
+| `src/assembly/command-plugins-main.mts` | assembly | added | 0 | 17 | 17 | 0 | 代码装配与配置加载器 |
 | `src/assembly/configuredPlugins.ts` | assembly | added | 0 | 125 | 125 | 58 | 代码装配与配置加载器 |
 | `src/assembly/startCli.ts` | assembly | added | 0 | 32 | 32 | 11 | 代码装配与配置加载器 |
 | `src/builtins/BuiltinCommandsPlugin.ts` | kernel | added | 0 | 67 | 67 | 1 | Phase 1 内置命令与六种图形的默认装配 |
@@ -76,16 +138,7 @@
 | `src/core/registries/index.ts` | kernel | added | 0 | 7 | 7 | 0 | 扩展点调用机制与插件激活事务 |
 | `src/core/trees/TreeRenderer.ts` | kernel | added | 0 | 61 | 61 | 9 | 扩展点调用机制与插件激活事务 |
 | `src/core/trees/index.ts` | kernel | added | 0 | 1 | 1 | 0 | 扩展点调用机制与插件激活事务 |
-| `src/doc/B成员文档.md` | doc | added | 0 | 310 | 310 | 0 | 设计与过程文档 |
-| `src/doc/C成员文档.md` | doc | added | 0 | 312 | 312 | 0 | 设计与过程文档 |
-| `src/doc/D成员文档.md` | doc | added | 0 | 334 | 334 | 0 | 设计与过程文档 |
-| `src/doc/adr-002-svg-read-fallback.md` | doc | added | 0 | 152 | 152 | 0 | 设计与过程文档 |
-| `src/doc/adr-003-plugin-activation-transaction.md` | doc | added | 0 | 193 | 193 | 0 | 设计与过程文档 |
-| `src/doc/adr-004-box-invariants.md` | doc | added | 0 | 33 | 33 | 0 | 设计与过程文档 |
-| `src/doc/architecture-after.puml` | doc | added | 0 | 126 | 126 | 0 | 设计与过程文档 |
-| `src/doc/architecture-before.puml` | doc | added | 0 | 102 | 102 | 0 | 设计与过程文档 |
-| `src/doc/architecture-diagrams.md` | doc | added | 0 | 104 | 104 | 0 | 设计与过程文档 |
-| `src/doc/extension-points-and-attribute-adr.md` | doc | added | 0 | 403 | 403 | 0 | 设计与过程文档 |
+| `src/doc/README.md` | doc | added | 0 | 5 | 5 | 0 | 设计与过程文档 |
 | `src/errors/EditorError.ts` | kernel | kept | 6 | 6 | 0 | 0 | CLI 内核：扩展点、注册表、分发、事务、领域模型与内置默认实现 |
 | `src/main.ts` | assembly | kept | 22 | 3 | -19 | -1 | 装配处：插件实例化、配置加载与进程入口 |
 | `src/model/DocumentSavepoint.ts` | kernel | added | 0 | 34 | 34 | 2 | CLI 内核：扩展点、注册表、分发、事务、领域模型与内置默认实现 |
@@ -108,6 +161,7 @@
 | `src/plugins/box/BoxShape.ts` | plugin | added | 0 | 30 | 30 | 6 | box 图形与 fill/label 属性插件 |
 | `src/plugins/box/BoxShapeProvider.ts` | plugin | added | 0 | 46 | 46 | 8 | box 图形与 fill/label 属性插件 |
 | `src/plugins/box/index.mts` | plugin | added | 0 | 18 | 18 | 0 | box 图形与 fill/label 属性插件 |
+| `src/plugins/box/package.json` | plugin | added | 0 | 10 | 10 | 0 | box 图形与 fill/label 属性插件 |
 | `src/plugins/command-dir/DirCommand.ts` | plugin | added | 0 | 30 | 30 | 8 | dir 命令插件与目录适配器 |
 | `src/plugins/command-dir/DirPlugin.ts` | plugin | added | 0 | 12 | 12 | 1 | dir 命令插件与目录适配器 |
 | `src/plugins/command-dir/DirectoryReader.ts` | plugin | added | 0 | 9 | 9 | 0 | dir 命令插件与目录适配器 |
@@ -130,6 +184,7 @@
 | `tests/CommandPlugins.test.ts` | test | added | 0 | 129 | 129 | 21 | 测试 |
 | `tests/ConfiguredPluginAssembly.test.ts` | test | added | 0 | 106 | 106 | 8 | 测试 |
 | `tests/DirCommand.test.ts` | test | added | 0 | 88 | 88 | 11 | 测试 |
+| `tests/ETranscripts.test.ts` | test | added | 0 | 192 | 192 | 11 | 测试 |
 | `tests/ExtensionRegistries.test.ts` | test | added | 0 | 187 | 187 | 5 | 测试 |
 | `tests/Phase1Regression.test.ts` | test | added | 0 | 95 | 95 | 0 | 测试 |
 | `tests/PluginActivationManager.test.ts` | test | added | 0 | 281 | 281 | 10 | 测试 |
