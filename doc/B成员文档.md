@@ -15,7 +15,7 @@ npm run typecheck
 npm test
 ```
 
-开发插件时优先从 [`src/api/index.ts`](../api/index.ts) 导入公开类型。不要依赖：
+开发插件时优先从 [`src/api/index.ts`](../src/api/index.ts) 导入公开类型。不要依赖：
 
 - `CliApplication` 的私有字段。
 - `CommandRegistry` 的内部 `Map`。
@@ -45,7 +45,7 @@ Phase 1 的 19 条命令已改为内置 `Command` 实现，禁用 Phase 2 可选
 
 ## 3. `Command` 契约
 
-接口位于 [`src/api/Command.ts`](../api/Command.ts)：
+接口位于 [`src/api/Command.ts`](../src/api/Command.ts)：
 
 ```ts
 interface Command {
@@ -68,7 +68,7 @@ interface Command {
 
 ## 4. `CommandContext` 可用能力
 
-接口位于 [`src/api/CommandContext.ts`](../api/CommandContext.ts)：
+接口位于 [`src/api/CommandContext.ts`](../src/api/CommandContext.ts)：
 
 ```ts
 interface CommandContext {

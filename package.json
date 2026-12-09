@@ -10,7 +10,8 @@
     "cli:commands": "npm run build && node dist/src/assembly/command-plugins-main.mjs",
     "test:commands": "npm run build && node --test dist/tests/CommandPlugins.test.js dist/tests/StatsCommand.test.js dist/tests/DirCommand.test.js dist/tests/CommandAssembly.test.js",
     "test:stats": "npm run build && node --test dist/tests/StatsCommand.test.js",
-    "test:dir": "npm run build && node --test dist/tests/DirCommand.test.js"
+    "test:dir": "npm run build && node --test dist/tests/DirCommand.test.js",
+    "metrics": "node scripts/generate-metrics.mjs"
   },
   "keywords": [],
   "author": "",

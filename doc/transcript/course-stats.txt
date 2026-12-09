@@ -1,0 +1,16 @@
+# §2.1 course counts. DFS meets rect, then circle, then text.
+# panel is one container; box is the other. Box leaves are counted.
+init 800 600
+stats
+create g panel
+create rect r1 40 40 160 90 #4a90d9 in panel
+create rect r2 230 40 160 90 #7ed321 in panel
+create circle c1 480 85 40 #f5a623 in panel
+create text t1 560 90 "样本" in panel
+create box n1 40 200 240 90 "说明"
+stats
+move r1 15 0
+undo
+stats
+tree
+save course-stats.svg

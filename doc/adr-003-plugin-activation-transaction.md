@@ -25,7 +25,7 @@ attributes
 
 ### 1. 所有插件先在独立暂存上下文中激活
 
-[`PluginActivationManager`](../core/plugins/PluginActivationManager.ts) 为每次激活创建四个空的临时注册表，并构造一个 `DefaultPluginContext`：
+[`PluginActivationManager`](../src/core/plugins/PluginActivationManager.ts) 为每次激活创建四个空的临时注册表，并构造一个 `DefaultPluginContext`：
 
 ```text
 staged CommandRegistry
@@ -184,10 +184,10 @@ shapes → commands → decorators → attributes
 
 ## 代码与测试证据
 
-- 激活事务：[`PluginActivationManager`](../core/plugins/PluginActivationManager.ts)
-- 正式上下文：[`DefaultPluginContext`](../core/plugins/DefaultPluginContext.ts)
-- CLI 统一装配：[`CliApplication`](../cli/CliApplication.ts)
-- 四个注册表：[`src/core/registries`](../core/registries/)
-- 原子提交与继续加载测试：[`PluginActivationManager.test.ts`](../../tests/PluginActivationManager.test.ts)
+- 激活事务：[`PluginActivationManager`](../src/core/plugins/PluginActivationManager.ts)
+- 正式上下文：[`DefaultPluginContext`](../src/core/plugins/DefaultPluginContext.ts)
+- CLI 统一装配：[`CliApplication`](../src/cli/CliApplication.ts)
+- 四个注册表：[`src/core/registries`](../src/core/registries/)
+- 原子提交与继续加载测试：[`PluginActivationManager.test.ts`](../tests/PluginActivationManager.test.ts)
 
 > 注：本文档定义并实现的是安全注册事务。配置文件解析和模块发现仍属于 D 任务，不应在验收时误认为已经完成。

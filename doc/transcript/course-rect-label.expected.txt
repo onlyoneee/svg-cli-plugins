@@ -1,0 +1,9 @@
+canvas 800x600 created
+rect#r1 created
+rect#r1 updated: fill="#f5a623"
+svg (800x600) *
+└── rect#r1 x=80 y=80 w=200 h=100 fill=#f5a623 *
+error: unknown attribute: label
+svg (800x600) *
+└── rect#r1 x=80 y=80 w=200 h=100 fill=#f5a623 *
+saved to course-rect.svg (1 elements)

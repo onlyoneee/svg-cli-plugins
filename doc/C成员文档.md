@@ -13,7 +13,7 @@ npm run typecheck
 npm test
 ```
 
-请优先从 [`src/api/index.ts`](../api/index.ts) 导入公开类型和公开领域类。先阅读：
+请优先从 [`src/api/index.ts`](../src/api/index.ts) 导入公开类型和公开领域类。先阅读：
 
 - [扩展点清单与属性事务 ADR](./extension-points-and-attribute-adr.md)
 - [SVG 读回与降级 ADR](./adr-002-svg-read-fallback.md)
@@ -72,7 +72,7 @@ box#n1
 
 ## 4. `ShapeProvider` 契约
 
-接口位于 [`src/api/ShapeProvider.ts`](../api/ShapeProvider.ts)：
+接口位于 [`src/api/ShapeProvider.ts`](../src/api/ShapeProvider.ts)：
 
 ```ts
 interface ShapeProvider {
@@ -166,7 +166,7 @@ box-fill
 box-label
 ```
 
-接口位于 [`src/api/AttributeHandler.ts`](../api/AttributeHandler.ts)。
+接口位于 [`src/api/AttributeHandler.ts`](../src/api/AttributeHandler.ts)。
 
 ### 7.1 `handles()`
 

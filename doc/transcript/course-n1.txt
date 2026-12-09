@@ -1,0 +1,16 @@
+# §3.4 and §4.4 on n1: tree, fill #f5a623, label, undo and redo each set.
+init 800 600
+create box n1 120 100 160 60 "开始"
+tree n1
+set n1 fill #f5a623
+tree n1
+undo
+tree n1
+redo
+tree n1
+set n1 label "处理数据 v2"
+tree n1
+undo
+tree n1
+redo
+tree n1

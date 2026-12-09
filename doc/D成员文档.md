@@ -19,7 +19,7 @@ npm test
 - [插件激活事务 ADR](./adr-003-plugin-activation-transaction.md)
 - [重构后依赖图](./architecture-diagrams.md)
 
-插件只依赖 [`src/api/index.ts`](../api/index.ts) 中的公开接口。配置加载器属于组合/装配层，可以调用 `PluginActivationManager`，但不能复制另一套注册和回滚逻辑。
+插件只依赖 [`src/api/index.ts`](../src/api/index.ts) 中的公开接口。配置加载器属于组合/装配层，可以调用 `PluginActivationManager`，但不能复制另一套注册和回滚逻辑。
 
 ## 2. A 已经提供的能力
 

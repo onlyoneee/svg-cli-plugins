@@ -5,3 +5,4 @@ coverage/
 .env
 .DS_Store
 Thumbs.db
+doc/transcript/_stage/

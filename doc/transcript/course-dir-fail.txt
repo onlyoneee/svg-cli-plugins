@@ -1,0 +1,3 @@
+# §2.2 unreadable working directory, then another command still runs.
+dir
+init 800 600

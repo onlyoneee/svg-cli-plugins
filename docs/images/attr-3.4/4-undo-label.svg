@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220">
+  <g id="n1" data-kind="box">
+    <rect id="n1-rect" fill="#f5a623" x="40" y="50" width="200" height="80"/>
+    <text id="n1-label" x="60" y="95">开始</text>
+  </g>
+</svg>

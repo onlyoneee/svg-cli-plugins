@@ -10,9 +10,9 @@
 - [ADR-002：SVG 专用图形读回与缺失插件降级](./adr-002-svg-read-fallback.md)
 - [ADR-003：插件激活的暂存、校验与原子提交](./adr-003-plugin-activation-transaction.md)
 - [重构前后模块依赖图说明](./architecture-diagrams.md)
-- [B 任务交接：stats 与 dir 命令插件](./handoff-b-command-plugins.md)
-- [C 任务交接：box 与属性处理器](./handoff-c-box-attribute-plugin.md)
-- [D 任务交接：树标签与配置加载器](./handoff-d-tree-loader.md)
+- [B 任务交接：stats 与 dir 命令插件](./B成员文档.md)
+- [C 任务交接：box 与属性处理器](./C成员文档.md)
+- [D 任务交接：树标签与配置加载器](./D成员文档.md)
 
 ## 1. 文档目的
 
@@ -46,10 +46,10 @@ Command / ShapeProvider / AttributeHandler / TreeDecorator
 
 ### 3.1 接口与注册
 
-- 接口：[`src/api/Command.ts`](../api/Command.ts)
-- 注册入口：[`src/api/CommandRegistration.ts`](../api/CommandRegistration.ts)
-- 注册表：[`src/core/registries/CommandRegistry.ts`](../core/registries/CommandRegistry.ts)
-- 分发器：[`src/core/commands/CommandDispatcher.ts`](../core/commands/CommandDispatcher.ts)
+- 接口：[`src/api/Command.ts`](../src/api/Command.ts)
+- 注册入口：[`src/api/CommandRegistration.ts`](../src/api/CommandRegistration.ts)
+- 注册表：[`src/core/registries/CommandRegistry.ts`](../src/core/registries/CommandRegistry.ts)
+- 分发器：[`src/core/commands/CommandDispatcher.ts`](../src/core/commands/CommandDispatcher.ts)
 
 每个命令必须声明：
 
@@ -78,7 +78,7 @@ CLI 分词
 
 ### 3.3 当前实现与缺省行为
 
-内置实现位于 [`src/builtins/commands/BuiltinCliCommands.ts`](../builtins/commands/BuiltinCliCommands.ts)，提供 Phase 1 的 19 条命令。它们由 `BuiltinCommandsPlugin` 注册，因此默认启动时行为保持不变。
+内置实现位于 [`src/builtins/commands/BuiltinCliCommands.ts`](../src/builtins/commands/BuiltinCliCommands.ts)，提供 Phase 1 的 19 条命令。它们由 `BuiltinCommandsPlugin` 注册，因此默认启动时行为保持不变。
 
 没有找到命令时：
 
@@ -98,10 +98,10 @@ error: unknown command: <name>
 
 ### 4.1 接口与注册
 
-- 接口：[`src/api/ShapeProvider.ts`](../api/ShapeProvider.ts)
-- 注册表：[`src/core/registries/ShapeProviderRegistry.ts`](../core/registries/ShapeProviderRegistry.ts)
-- 创建与读回分发：[`src/model/ShapeFactory.ts`](../model/ShapeFactory.ts)
-- 内置实现：[`src/builtins/shapes/BuiltinShapeProviders.ts`](../builtins/shapes/BuiltinShapeProviders.ts)
+- 接口：[`src/api/ShapeProvider.ts`](../src/api/ShapeProvider.ts)
+- 注册表：[`src/core/registries/ShapeProviderRegistry.ts`](../src/core/registries/ShapeProviderRegistry.ts)
+- 创建与读回分发：[`src/model/ShapeFactory.ts`](../src/model/ShapeFactory.ts)
+- 内置实现：[`src/builtins/shapes/BuiltinShapeProviders.ts`](../src/builtins/shapes/BuiltinShapeProviders.ts)
 
 Provider 同时负责两条路径：
 
@@ -162,11 +162,11 @@ error: unknown shape type: <type> (is the plugin loaded?)
 
 ### 5.1 接口与调用位置
 
-- 接口：[`src/api/AttributeHandler.ts`](../api/AttributeHandler.ts)
-- 公开上下文：[`src/api/AttributeHandlerContext.ts`](../api/AttributeHandlerContext.ts)
-- 注册表：[`src/core/registries/AttributeHandlerRegistry.ts`](../core/registries/AttributeHandlerRegistry.ts)
-- 分发位置：[`src/commands/SetCommand.ts`](../commands/SetCommand.ts)
-- 增量事务：[`src/core/attributes/AttributeTransaction.ts`](../core/attributes/AttributeTransaction.ts)
+- 接口：[`src/api/AttributeHandler.ts`](../src/api/AttributeHandler.ts)
+- 公开上下文：[`src/api/AttributeHandlerContext.ts`](../src/api/AttributeHandlerContext.ts)
+- 注册表：[`src/core/registries/AttributeHandlerRegistry.ts`](../src/core/registries/AttributeHandlerRegistry.ts)
+- 分发位置：[`src/commands/SetCommand.ts`](../src/commands/SetCommand.ts)
+- 增量事务：[`src/core/attributes/AttributeTransaction.ts`](../src/core/attributes/AttributeTransaction.ts)
 
 ### 5.2 分发规则
 
@@ -215,11 +215,11 @@ set t1 text "hello"
 
 ### 6.1 接口与调用位置
 
-- 接口：[`src/api/TreeDecorator.ts`](../api/TreeDecorator.ts)
-- 节点视图：[`src/api/TreeNodeView.ts`](../api/TreeNodeView.ts)
-- 只读上下文：[`src/api/TreeDecorationContext.ts`](../api/TreeDecorationContext.ts)
-- 注册表：[`src/core/registries/TreeDecoratorRegistry.ts`](../core/registries/TreeDecoratorRegistry.ts)
-- 调用位置：[`src/core/trees/TreeRenderer.ts`](../core/trees/TreeRenderer.ts)
+- 接口：[`src/api/TreeDecorator.ts`](../src/api/TreeDecorator.ts)
+- 节点视图：[`src/api/TreeNodeView.ts`](../src/api/TreeNodeView.ts)
+- 只读上下文：[`src/api/TreeDecorationContext.ts`](../src/api/TreeDecorationContext.ts)
+- 注册表：[`src/core/registries/TreeDecoratorRegistry.ts`](../src/core/registries/TreeDecoratorRegistry.ts)
+- 调用位置：[`src/core/trees/TreeRenderer.ts`](../src/core/trees/TreeRenderer.ts)
 
 ### 6.2 标签组合规则
 
@@ -246,7 +246,7 @@ g#n1 (box) *
 
 ## 7. 插件注册事务
 
-- 实现：[`src/core/plugins/PluginActivationManager.ts`](../core/plugins/PluginActivationManager.ts)
+- 实现：[`src/core/plugins/PluginActivationManager.ts`](../src/core/plugins/PluginActivationManager.ts)
 - 四个正式注册表通过 `DefaultPluginContext` 提供。
 
 所有内置插件和可选插件经过同一流程：
@@ -387,11 +387,11 @@ restore change 1
 
 ## 验证证据
 
-- Phase 1 基线：[`tests/Phase1Regression.test.ts`](../../tests/Phase1Regression.test.ts)
-- 属性事务：[`tests/AttributeHandlerIntegration.test.ts`](../../tests/AttributeHandlerIntegration.test.ts)
-- ShapeProvider 接入：[`tests/ShapeProviderIntegration.test.ts`](../../tests/ShapeProviderIntegration.test.ts)
-- TreeDecorator 接入：[`tests/TreeDecoratorIntegration.test.ts`](../../tests/TreeDecoratorIntegration.test.ts)
-- 插件激活事务：[`tests/PluginActivationManager.test.ts`](../../tests/PluginActivationManager.test.ts)
+- Phase 1 基线：[`tests/Phase1Regression.test.ts`](../tests/Phase1Regression.test.ts)
+- 属性事务：[`tests/AttributeHandlerIntegration.test.ts`](../tests/AttributeHandlerIntegration.test.ts)
+- ShapeProvider 接入：[`tests/ShapeProviderIntegration.test.ts`](../tests/ShapeProviderIntegration.test.ts)
+- TreeDecorator 接入：[`tests/TreeDecoratorIntegration.test.ts`](../tests/TreeDecoratorIntegration.test.ts)
+- 插件激活事务：[`tests/PluginActivationManager.test.ts`](../tests/PluginActivationManager.test.ts)
 
 运行验证：
 

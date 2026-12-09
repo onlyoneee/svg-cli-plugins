@@ -1,0 +1,22 @@
+canvas 800x600 created
+(total 0, containers 0)
+g#panel created
+rect#r1 created in g#panel
+rect#r2 created in g#panel
+circle#c1 created in g#panel
+text#t1 created in g#panel
+box#n1 created (g#n1 + rect#n1-rect + text#n1-label)
+rect: 3  circle: 1  text: 2  (total 6, containers 2)
+rect#r1 moved to (55,40)
+rect#r1 moved back to (40,40)
+rect: 3  circle: 1  text: 2  (total 6, containers 2)
+svg (800x600) *
+├── g#panel *
+│   ├── rect#r1 x=40 y=40 w=160 h=90 fill=#4a90d9 *
+│   ├── rect#r2 x=230 y=40 w=160 h=90 fill=#7ed321 *
+│   ├── circle#c1 cx=480 cy=85 r=40 fill=#f5a623 *
+│   └── text#t1 (560,90) "样本" *
+└── g#n1 (box) *
+    ├── rect#n1-rect x=40 y=200 w=240 h=90 fill=#4a90d9 *
+    └── text#n1-label (60,250) "说明" *
+saved to course-stats.svg (8 elements)

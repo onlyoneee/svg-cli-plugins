@@ -1,0 +1,8 @@
+# §3.2: a rect has no label handler. fill still changes; label is rejected.
+init 800 600
+create rect r1 80 80 200 100 #4a90d9
+set r1 fill #f5a623
+tree
+set r1 label "开始"
+tree
+save course-rect.svg

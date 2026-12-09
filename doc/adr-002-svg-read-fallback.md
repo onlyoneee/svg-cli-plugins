@@ -38,7 +38,7 @@ readonly serializedKind?: string;
 
 ### 2. 查找顺序为“专用优先，标签降级”
 
-[`ShapeProviderRegistry.findForRead()`](../core/registries/ShapeProviderRegistry.ts) 使用以下规则：
+[`ShapeProviderRegistry.findForRead()`](../src/core/registries/ShapeProviderRegistry.ts) 使用以下规则：
 
 ```text
 读取 svgTag 和 data-kind
@@ -78,7 +78,7 @@ data-kind 是否有已注册的专用 provider？
 
 ### 4. 重复 ID 始终拒绝
 
-[`SvgReader`](../persistence/SvgReader.ts) 在构造图形前收集显式 ID，并在文档插入阶段检查整个子树。重复 ID 违反全局唯一性，不能通过 provider 降级消除。
+[`SvgReader`](../src/persistence/SvgReader.ts) 在构造图形前收集显式 ID，并在文档插入阶段检查整个子树。重复 ID 违反全局唯一性，不能通过 provider 降级消除。
 
 任何显式 ID 重复或新增子树内部 ID 冲突都使整个读取失败。
 
@@ -143,10 +143,10 @@ data-kind 是否有已注册的专用 provider？
 
 ## 代码与测试证据
 
-- 分发入口：[`ShapeFactory.createFromSvg()`](../model/ShapeFactory.ts)
-- 查找策略：[`ShapeProviderRegistry.findForRead()`](../core/registries/ShapeProviderRegistry.ts)
-- 文档构造：[`SvgReader`](../persistence/SvgReader.ts)
-- 专用读回及降级测试：[`ShapeProviderIntegration.test.ts`](../../tests/ShapeProviderIntegration.test.ts)
-- 读取原子性与重复 ID：[`SvgPersistence.test.ts`](../../tests/SvgPersistence.test.ts)
+- 分发入口：[`ShapeFactory.createFromSvg()`](../src/model/ShapeFactory.ts)
+- 查找策略：[`ShapeProviderRegistry.findForRead()`](../src/core/registries/ShapeProviderRegistry.ts)
+- 文档构造：[`SvgReader`](../src/persistence/SvgReader.ts)
+- 专用读回及降级测试：[`ShapeProviderIntegration.test.ts`](../tests/ShapeProviderIntegration.test.ts)
+- 读取原子性与重复 ID：[`SvgPersistence.test.ts`](../tests/SvgPersistence.test.ts)
 
 > 注：文中的 `box` 用于说明 C 任务的预期接入方式；当前 A 任务只提供通用机制，不包含 `box` 的生产实现。

@@ -1,0 +1,4 @@
+[DIR]  docs
+[DIR]  plugins
+[FILE]  demo.svg
+[FILE]  package.json

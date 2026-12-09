@@ -1,0 +1,3 @@
+init 800 600
+create box n1 120 100 160 60 "开始"
+save n1-1-create.svg

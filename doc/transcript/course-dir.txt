@@ -1,0 +1,2 @@
+# §2.2 course listing: docs, plugins, demo.svg, package.json.
+dir

@@ -80,8 +80,8 @@ BuiltinCommandsPlugin       → 19 条原有命令
 如果本地安装了 PlantUML，可以在仓库根目录生成图片：
 
 ```bash
-plantuml src/doc/architecture-before.puml
-plantuml src/doc/architecture-after.puml
+plantuml doc/architecture-before.puml
+plantuml doc/architecture-after.puml
 ```
 
 也可以使用支持 PlantUML 的编辑器预览 `.puml` 文件。生成的 PNG/SVG 是否提交由小组最终文档约定决定，源 `.puml` 文件必须提交。
